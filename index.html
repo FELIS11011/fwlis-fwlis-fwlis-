@@ -29,6 +29,7 @@ a{color:inherit}
 .band{padding:clamp(26px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1100px;margin:0 auto}
 h1,h2,h3{margin:0;line-height:1.08;font-weight:700;text-wrap:balance}
+#builds .wrap{max-width:1040px}
 #builds h2,#videos h2{display:inline-block;background:linear-gradient(transparent 62%,var(--yel) 62%,var(--yel) 88%,transparent 88%);padding:0 6px}
 .spark{position:absolute;color:var(--yel);font-size:26px;pointer-events:none;animation:wig 3s ease-in-out infinite}
 h1{font-size:clamp(42px,7vw,66px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}
@@ -58,13 +59,13 @@ nav a:hover,nav a:focus-visible{background:var(--sky);outline:none}
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
 @media(prefers-reduced-motion:reduce){.bob,.gear,.lid,.emo span{animation:none}}
 /* shelf */
-.shelf{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;margin-top:26px}.shelf .tile{flex:0 0 calc((100% - 78px)/4)}
+.shelf{display:flex;flex-wrap:wrap;justify-content:center;gap:40px 36px;margin-top:34px;padding:0 6px}.shelf .tile{flex:0 0 calc((100% - 72px)/3)}
 .tile{display:block;text-decoration:none;background:var(--card);border-radius:32px;border:3px solid var(--doo);box-shadow:5px 5px 0 var(--doo);overflow:hidden;transition:transform .2s;position:relative}
 .tile:nth-child(odd){rotate:-1deg}.tile:nth-child(even){rotate:1deg}
 .tile:hover,.tile:focus-visible{transform:translateY(-6px) scale(1.02);outline:none}
 .tile .ph{aspect-ratio:4/5;background:var(--tc);padding:12px}
 .media{width:100%;height:100%;object-fit:cover;border-radius:22px;border:6px solid #fff;display:block;background:#fff}
-.tile .tx{padding:14px 20px 18px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.tile .tx{padding:18px 22px 22px;display:flex;justify-content:space-between;gap:10px;align-items:center}
 .tile p{margin:2px 0 0;font-size:15px;color:var(--soft)}
 .go{flex:none;width:44px;height:44px;border-radius:50%;background:var(--tc);display:grid;place-items:center;font-weight:700;color:var(--doo)}
 .badge{position:absolute;top:24px;right:24px;background:#fff;color:#2c3a5e;border:2px solid var(--doo);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;box-shadow:2px 2px 0 var(--doo)}
@@ -121,7 +122,7 @@ footer{text-align:center;color:var(--soft);font-size:15px}
 .feat .star{display:inline-block;background:var(--yel);color:#4a3a00;border:2px solid var(--doo);border-radius:999px;padding:4px 14px;font-weight:600;font-size:14px;box-shadow:2px 2px 0 var(--doo)}
 .feat h3{font-size:clamp(28px,4vw,40px);margin:12px 0 8px}
 .feat p{margin:0 0 18px;color:var(--soft);font-size:18px}
-.bub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px) minmax(0,1fr);gap:18px;align-items:center;position:relative;padding:10px 0}
+.bub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px) minmax(0,1fr);max-width:900px;margin:0 auto;gap:18px;align-items:center;position:relative;padding:10px 0}
 .bub:before{content:"";position:absolute;inset:6% 18%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.55;z-index:0;border-radius:50%}
 .bub>*{position:relative;z-index:1}
 .side-b{display:flex;flex-direction:column;align-items:center;gap:22px}
@@ -135,10 +136,10 @@ footer{text-align:center;color:var(--soft);font-size:15px}
 .main video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:32px;background:#000;display:block}
 .main .cap{font-weight:600;margin-top:14px;text-align:center}
 .main .pin{display:inline-block;background:var(--c);color:var(--doo);border-radius:999px;padding:2px 10px;font-size:13px;margin-right:6px}
-.bub.solo{grid-template-columns:minmax(0,320px);justify-content:center}.bub.solo .side-b{display:none}
+.bub.solo{grid-template-columns:minmax(0,260px);justify-content:center}.bub.solo .side-b{display:none}
 @media(max-width:700px){.bub{grid-template-columns:1fr}.bub .main{order:-1;max-width:290px;margin:0 auto;width:100%}.side-b{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px}.bb{transform:none;--s:104px!important}.bub:before{inset:0 10%}}
 @media(prefers-reduced-motion:reduce){.bb{animation:none}}
-.more{margin-top:30px;--c:#cdbaf0}.more .bub{max-width:760px;margin:0 auto;grid-template-columns:minmax(0,1fr) minmax(0,250px) minmax(0,1fr)}.more .pin{display:none}
+.more{margin-top:30px;--c:#cdbaf0}.more .bub{max-width:700px;margin:0 auto;grid-template-columns:minmax(0,1fr) minmax(0,220px) minmax(0,1fr)}.more .pin{display:none}
 @media(max-width:640px){.feat,.player{grid-template-columns:1fr}.main{max-width:300px;margin:0 auto;width:100%}}
 
 .ribbon{overflow:hidden;background:var(--yel);border-block:3px solid var(--doo);transform:rotate(-1.2deg);margin:6px -10px 10px;padding:10px 0}
@@ -151,16 +152,19 @@ footer{text-align:center;color:var(--soft);font-size:15px}
 .side{position:relative}.mascot{cursor:pointer}
 .tile:hover .media{animation:wob .5s ease}
 @keyframes wob{30%{transform:rotate(-2deg)}60%{transform:rotate(2deg)}}
-.walk{display:inline-block;font-size:60px;line-height:1;animation:walk 9s linear infinite}
+.walk{display:inline-block;width:110px;animation:walk 9s linear infinite}.walk svg{width:100%;height:auto;display:block;overflow:visible}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 @keyframes walk{0%{transform:translateX(-120px) scaleX(1)}49%{transform:translateX(120px) scaleX(1)}50%{transform:translateX(120px) scaleX(-1)}99%{transform:translateX(-120px) scaleX(-1)}100%{transform:translateX(-120px) scaleX(1)}}
 @media(prefers-reduced-motion:reduce){.rtrack,.walk,.paw,.meow{animation:none}}
-@media(max-width:1000px){.shelf .tile{flex-basis:calc((100% - 52px)/3)}}
+
 @media(max-width:860px){.shelf{gap:16px}.shelf .tile{flex-basis:calc(50% - 8px)}}
 @media(max-width:640px){.hero .wrap,.phead,.ep{grid-template-columns:1fr}.mascot{max-width:250px;order:-1}.facts{grid-template-columns:1fr}.tile .tx{padding:12px 14px 14px}.tile h3{font-size:18px}.go{width:36px;height:36px}}
 
 @media(max-width:700px){.more .bub{grid-template-columns:1fr!important}.more .main{max-width:240px}}
-@media(max-width:640px){.tile .go{display:none}.tile .tx{padding:12px 14px 16px}.tile h3{font-size:17px;line-height:1.15}.tile p{font-size:14px;margin-top:4px}.badge{top:18px;right:18px;font-size:12px;padding:3px 9px}.shelf .tile{rotate:0deg}.hero .wrap{gap:8px}.emo{font-size:48px}.walk{font-size:48px}.links .btn{font-size:16px}}
+@media(max-width:640px){.tile .go{display:none}.tile .tx{padding:12px 14px 16px}.tile h3{font-size:17px;line-height:1.15}.tile p{font-size:14px;margin-top:4px}.badge{top:18px;right:18px;font-size:12px;padding:3px 9px}.shelf .tile{rotate:0deg}.hero .wrap{gap:8px}.emo{font-size:48px}.walk{width:90px}.links .btn{font-size:16px}}
+
+.tile.soon{border-style:dashed;background:transparent;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;gap:10px;color:var(--soft);min-height:300px}
+.tile.soon svg{width:130px;height:auto;overflow:visible}.tile.soon b{color:var(--ink);font-size:20px}
 </style>
 </head>
 <body>
@@ -218,7 +222,30 @@ footer{text-align:center;color:var(--soft);font-size:15px}
 
 <main class="view band" id="v-proj" hidden><div class="wrap" id="proj"></div></main>
 
-<footer class="band"><div class="walk" aria-hidden="true">🐱</div><p style="margin:8px 0 0">made by Bella · fwllis 🐾⚙️ · tap anywhere for paws</p></footer>
+<footer class="band"><div class="walk" aria-hidden="true"><svg class="mini" viewBox="0 0 320 280" aria-hidden="true">
+      <ellipse cx="150" cy="262" rx="110" ry="12" fill="#2c3a5e" opacity=".12"/>
+      <g class="bob">
+        <path d="M232 196 q30 -6 34 -40" fill="none" stroke="#62464e" stroke-width="12" stroke-linecap="round"/>
+        <path d="M232 196 q30 -6 34 -40" fill="none" stroke="#fff3b8" stroke-width="5" stroke-linecap="round"/>
+        <g class="gear">
+          <g fill="#ffd66e" stroke="#62464e" stroke-width="5" stroke-linejoin="round">
+            <path d="M266 108 l9 2 3 -9 10 4 -2 9 8 6 8 -5 6 9 -8 6 1 10 9 3 -2 10 -10 -1 -4 9 6 8 -9 7 -6 -8 -9 3 -1 10 -11 -1 1 -10 -9 -4 -7 7 -7 -8 7 -7 -3 -9 -10 0 -1 -11 10 -1 3 -9 -7 -7 8 -7 7 6 9 -3z"/>
+          </g>
+          <circle cx="270" cy="140" r="10" fill="#fff3b8" stroke="#62464e" stroke-width="5"/>
+        </g>
+        <path d="M78 96 Q70 40 98 52 Q118 62 124 80 Z M216 96 Q224 40 196 52 Q176 62 170 80 Z" fill="#fff3b8" stroke="#62464e" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M88 84 Q86 62 100 68 Q108 72 110 80 Z M206 84 Q208 62 194 68 Q186 72 184 80 Z" fill="#f6b8c8"/>
+        <path d="M147 70 C214 70 244 112 244 168 C244 226 204 252 147 252 C90 252 50 226 50 168 C50 112 80 70 147 70 Z" fill="#fff3b8" stroke="#62464e" stroke-width="7"/>
+        <ellipse cx="102" cy="112" rx="26" ry="15" fill="#fff" opacity=".7" transform="rotate(-25 102 112)"/>
+        <path d="M128 76 q8 14 0 26 M147 74 q0 16 0 28 M166 76 q-8 14 0 26" fill="none" stroke="#ffd66e" stroke-width="6" stroke-linecap="round"/>
+        <g class="lid"><circle cx="116" cy="160" r="10" fill="#5a4a66"/><circle cx="178" cy="160" r="10" fill="#5a4a66"/></g>
+        <circle cx="119" cy="156" r="3" fill="#fff"/><circle cx="181" cy="156" r="3" fill="#fff"/>
+        <path d="M135 180 q6 9 12 0 q6 9 12 0" fill="none" stroke="#62464e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="94" cy="186" rx="15" ry="9" fill="#f6b8c8"/><ellipse cx="200" cy="186" rx="15" ry="9" fill="#f6b8c8"/>
+        <ellipse cx="112" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
+        <ellipse cx="182" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
+      </g>
+    </svg></div><p style="margin:8px 0 0">made by Bella · fwllis 🐾⚙️ · tap anywhere for paws</p></footer>
 
 <script>
 {
@@ -226,7 +253,7 @@ const P=[{"id": "blush-carousel", "featured": true, "t": "Blush Carousel", "emoj
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const loopV=n=>`<img class="media" src="a_${n}.webp" alt="" loading="lazy" decoding="async">`;
 let pid=0;
-const SZ=[150,126,140,118,146,122,134];
+const SZ=[124,106,116,100,120,104,112];
 const reel=v=>{if(!v.length)return '';const k='pl'+(pid++),[s,c]=v[0];
  const bub=(x,j)=>`<button class="bb${j==0?' on':''}" style="--s:${SZ[j%SZ.length]}px;--d:${(j*0.7)%3}s;--x:${j%2?14:-10}px" data-v="${x[0]}" data-c="${esc(x[1])}" data-k="${k}" data-j="${j}"><img src="th_${x[0].slice(2)}.jpg" alt=""><span>${j==0?'⭐ ':''}${esc(x[1])}</span></button>`;
  const L=v.map((x,j)=>[x,j]).filter(([x,j])=>j%2==0),R=v.map((x,j)=>[x,j]).filter(([x,j])=>j%2==1);
@@ -242,7 +269,30 @@ document.addEventListener('click',e=>{const b=e.target.closest('.bb');if(!b)retu
 document.getElementById('extra').innerHTML=reel(EXTRA);
 document.getElementById('shelf').innerHTML=P.map(p=>`<a class="tile" href="#${p.id}" style="--tc:${p.c}">
 <div class="ph">${loopV(p.loop)}</div>${p.badge?`<span class="badge">${esc(p.badge)}</span>`:''}${p.new?'<span class="badge new">new!</span>':''}${p.featured?'<span class="badge new">⭐ my fav</span>':''}
-<div class="tx"><div><h3>${p.emoji} ${esc(p.t)}</h3><p>${esc(p.one)}</p></div><span class="go">→</span></div></a>`).join('');
+<div class="tx"><div><h3>${p.emoji} ${esc(p.t)}</h3><p>${esc(p.one)}</p></div><span class="go">→</span></div></a>`).join('')+`<div class="tile soon"><svg class="mini" viewBox="0 0 320 280" aria-hidden="true">
+      <ellipse cx="150" cy="262" rx="110" ry="12" fill="#2c3a5e" opacity=".12"/>
+      <g class="bob">
+        <path d="M232 196 q30 -6 34 -40" fill="none" stroke="#62464e" stroke-width="12" stroke-linecap="round"/>
+        <path d="M232 196 q30 -6 34 -40" fill="none" stroke="#fff3b8" stroke-width="5" stroke-linecap="round"/>
+        <g class="gear">
+          <g fill="#ffd66e" stroke="#62464e" stroke-width="5" stroke-linejoin="round">
+            <path d="M266 108 l9 2 3 -9 10 4 -2 9 8 6 8 -5 6 9 -8 6 1 10 9 3 -2 10 -10 -1 -4 9 6 8 -9 7 -6 -8 -9 3 -1 10 -11 -1 1 -10 -9 -4 -7 7 -7 -8 7 -7 -3 -9 -10 0 -1 -11 10 -1 3 -9 -7 -7 8 -7 7 6 9 -3z"/>
+          </g>
+          <circle cx="270" cy="140" r="10" fill="#fff3b8" stroke="#62464e" stroke-width="5"/>
+        </g>
+        <path d="M78 96 Q70 40 98 52 Q118 62 124 80 Z M216 96 Q224 40 196 52 Q176 62 170 80 Z" fill="#fff3b8" stroke="#62464e" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M88 84 Q86 62 100 68 Q108 72 110 80 Z M206 84 Q208 62 194 68 Q186 72 184 80 Z" fill="#f6b8c8"/>
+        <path d="M147 70 C214 70 244 112 244 168 C244 226 204 252 147 252 C90 252 50 226 50 168 C50 112 80 70 147 70 Z" fill="#fff3b8" stroke="#62464e" stroke-width="7"/>
+        <ellipse cx="102" cy="112" rx="26" ry="15" fill="#fff" opacity=".7" transform="rotate(-25 102 112)"/>
+        <path d="M128 76 q8 14 0 26 M147 74 q0 16 0 28 M166 76 q-8 14 0 26" fill="none" stroke="#ffd66e" stroke-width="6" stroke-linecap="round"/>
+        <g class="lid"><circle cx="116" cy="160" r="10" fill="#5a4a66"/><circle cx="178" cy="160" r="10" fill="#5a4a66"/></g>
+        <circle cx="119" cy="156" r="3" fill="#fff"/><circle cx="181" cy="156" r="3" fill="#fff"/>
+        <path d="M135 180 q6 9 12 0 q6 9 12 0" fill="none" stroke="#62464e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="94" cy="186" rx="15" ry="9" fill="#f6b8c8"/><ellipse cx="200" cy="186" rx="15" ry="9" fill="#f6b8c8"/>
+        <ellipse cx="112" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
+        <ellipse cx="182" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
+      </g>
+    </svg><b>next build loading…</b><span>something cute is on my print bed ✨</span></div>`;
 const home=document.getElementById('v-home'),pv=document.getElementById('v-proj'),box=document.getElementById('proj');
 const page=p=>{
   let mid='';
