@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fwllis 🐾⚙️</title>
+<meta name="description" content="fwllis: Bella's corner of the internet. Builds, study hub, videos.">
+<meta property="og:title" content="fwllis 🐾⚙️">
+<meta property="og:description" content="tiny builds with moving parts, my study hub + videos">
+<meta property="og:image" content="https://fwllis.com/thumb.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eaf4ff,#16223d);--sky:light-dark(#cfe5ff,#1f3156);--card:light-dark(#fff,#25395f);--ink:light-dark(#2c3a5e,#eef3ff);--soft:light-dark(#617399,#b9c7e4);--line:light-dark(#d4e4f8,#34507c);--yel:#ffd66e;--doo:#62464e}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 12% 8%,light-dark(#fff6c9,#2a3557) 0,transparent 28%),radial-gradient(circle at 88% 18%,light-dark(#e6dcff,#2b2f5e) 0,transparent 30%),radial-gradient(circle at 50% 80%,light-dark(#dff6ec,#1d3348) 0,transparent 35%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.55 Fredoka,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:clamp(28px,6vh,70px) 18px 40px}
+.top{text-align:center;max-width:620px}
+.mascot{width:min(230px,58vw);overflow:visible}
+.bob{animation:bob 3s ease-in-out infinite}.gear{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}.lid{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}@keyframes wig{0%,100%{rotate:-4deg}50%{rotate:4deg}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+h1{font-size:clamp(46px,9vw,72px);margin:6px 0 0;line-height:1}
+h1 span{background:linear-gradient(transparent 60%,var(--yel) 60%,var(--yel) 90%,transparent 90%);padding:0 8px}
+.sub{color:var(--soft);font-size:20px;margin:10px 0 30px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;width:min(860px,100%)}
+.door{display:flex;gap:16px;align-items:center;text-decoration:none;color:#2c3a5e;background:var(--c);border:3px solid var(--doo);border-radius:28px;box-shadow:5px 5px 0 var(--doo);padding:20px 22px;transition:transform .2s}
+.door:nth-child(odd){rotate:-1deg}.door:nth-child(even){rotate:1deg}
+.door:hover,.door:focus-visible{transform:translateY(-5px) scale(1.02);outline:none}
+.door:active{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--doo)}
+.ico{flex:none;width:62px;height:62px;border-radius:20px;background:#fff;border:3px solid var(--doo);display:grid;place-items:center;font-size:32px}
+.door:hover .ico{animation:wig .6s ease-in-out infinite}
+.door b{display:block;font-size:22px;line-height:1.1}
+.door small{display:block;font-size:15px;opacity:.8;margin-top:3px}
+.soon{opacity:.75;border-style:dashed;pointer-events:none}
+footer{margin-top:44px;color:var(--soft);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="top">
+<svg class="mascot" viewBox="0 0 320 280" role="img" aria-label="A round cute cat with a gear for a tail">
+      <ellipse cx="150" cy="262" rx="110" ry="12" fill="#2c3a5e" opacity=".12"/>
+      <g class="bob">
+        <path d="M232 196 q30 -6 34 -40" fill="none" stroke="#62464e" stroke-width="12" stroke-linecap="round"/>
+        <path d="M232 196 q30 -6 34 -40" fill="none" stroke="#fff3b8" stroke-width="5" stroke-linecap="round"/>
+        <g class="gear">
+          <g fill="#ffd66e" stroke="#62464e" stroke-width="5" stroke-linejoin="round">
+            <path d="M266 108 l9 2 3 -9 10 4 -2 9 8 6 8 -5 6 9 -8 6 1 10 9 3 -2 10 -10 -1 -4 9 6 8 -9 7 -6 -8 -9 3 -1 10 -11 -1 1 -10 -9 -4 -7 7 -7 -8 7 -7 -3 -9 -10 0 -1 -11 10 -1 3 -9 -7 -7 8 -7 7 6 9 -3z"/>
+          </g>
+          <circle cx="270" cy="140" r="10" fill="#fff3b8" stroke="#62464e" stroke-width="5"/>
+        </g>
+        <path d="M78 96 Q70 40 98 52 Q118 62 124 80 Z M216 96 Q224 40 196 52 Q176 62 170 80 Z" fill="#fff3b8" stroke="#62464e" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M88 84 Q86 62 100 68 Q108 72 110 80 Z M206 84 Q208 62 194 68 Q186 72 184 80 Z" fill="#f6b8c8"/>
+        <path d="M147 70 C214 70 244 112 244 168 C244 226 204 252 147 252 C90 252 50 226 50 168 C50 112 80 70 147 70 Z" fill="#fff3b8" stroke="#62464e" stroke-width="7"/>
+        <ellipse cx="102" cy="112" rx="26" ry="15" fill="#fff" opacity=".7" transform="rotate(-25 102 112)"/>
+        <path d="M128 76 q8 14 0 26 M147 74 q0 16 0 28 M166 76 q-8 14 0 26" fill="none" stroke="#ffd66e" stroke-width="6" stroke-linecap="round"/>
+        <g class="lid"><circle cx="116" cy="160" r="10" fill="#5a4a66"/><circle cx="178" cy="160" r="10" fill="#5a4a66"/></g>
+        <circle cx="119" cy="156" r="3" fill="#fff"/><circle cx="181" cy="156" r="3" fill="#fff"/>
+        <path d="M135 180 q6 9 12 0 q6 9 12 0" fill="none" stroke="#62464e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="94" cy="186" rx="15" ry="9" fill="#f6b8c8"/><ellipse cx="200" cy="186" rx="15" ry="9" fill="#f6b8c8"/>
+        <ellipse cx="112" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
+        <ellipse cx="182" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
+      </g>
+    </svg>
+<h1><span>fwllis</span></h1>
+<p class="sub">hi, I'm Bella 🐾 tiny builds with moving parts</p>
+</div>
+<main class="doors">
+<a class="door" href="portfolio" style="--c:#ffd66e"><span class="ico">⚙️</span><span><b>my builds</b><small>things I designed, printed + coded</small></span></a>
+<a class="door soon" style="--c:#cfe5ff" aria-disabled="true"><span class="ico">📚</span><span><b>study hub</b><small>coming tonight ✨</small></span></a>
+<a class="door" href="https://www.youtube.com/@fwllis" style="--c:#ffc9d9"><span class="ico">▶️</span><span><b>YouTube</b><small>new build videos every day</small></span></a>
+<a class="door" href="https://www.tiktok.com/@fwllis" style="--c:#d9ccff"><span class="ico">🎵</span><span><b>TikTok</b><small>same videos, tiny screen</small></span></a>
+<a class="door soon" style="--c:#c9f0dc" aria-disabled="true"><span class="ico">🎮</span><span><b>games</b><small>coming soon ✨</small></span></a>
+</main>
+<footer>made by Bella · fwllis 🐾⚙️</footer>
+</body>
+</html>
