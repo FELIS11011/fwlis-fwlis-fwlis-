@@ -27,7 +27,7 @@ const css=`.fwl-pill{position:fixed;right:14px;bottom:14px;z-index:99999;font:60
 .fwl-pill>button,.fwl-box button{font:inherit;cursor:pointer;border:3px solid #62464e;border-radius:999px;background:#fff;color:#2c3a5e;padding:9px 16px;box-shadow:3px 3px 0 #62464e}
 .fwl-box{position:absolute;right:0;bottom:56px;width:270px;background:#fff;color:#2c3a5e;border:3px solid #62464e;border-radius:22px;box-shadow:5px 5px 0 #62464e;padding:16px;display:grid;gap:10px}
 .fwl-box input{font:inherit;border:2px solid #d4e4f8;border-radius:14px;padding:9px 12px}
-.fwl-box small{color:#617399;font-weight:500}.fwl-g{background:#ffd66e!important}`;
+.fwl-box[hidden]{display:none}.fwl-box small{color:#617399;font-weight:500}.fwl-g{background:#ffd66e!important}`;
 function ui(s){
   const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   const w=document.createElement('div');w.className='fwl-pill';document.body.appendChild(w);
