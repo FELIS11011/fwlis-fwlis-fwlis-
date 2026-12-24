@@ -49,8 +49,8 @@ function ui(s){
 function isStudy(){return document.documentElement.dataset.fwllisStudy||/\/study\/?$/.test(location.pathname)}
 /* study hub = preview only until you log in */
 function lock(){
-  const st=document.createElement('style');st.textContent=`body>*:not(.fwl-pill):not(.fwl-lock){filter:blur(2.5px);pointer-events:none!important;user-select:none}
-.fwl-lock{position:fixed;inset:0;z-index:99998;display:grid;place-items:center;background:rgba(255,255,255,.35)}
+  const st=document.createElement('style');st.textContent=`body>*:not(.fwl-pill):not(.fwl-lock){filter:blur(18px);visibility:hidden;pointer-events:none!important;user-select:none}
+.fwl-lock{position:fixed;inset:0;z-index:99998;display:grid;place-items:center;background:linear-gradient(160deg,#fff6d8,#e9ecff)}
 .fwl-lock>div{background:#fff;color:#2c3a5e;border:3px solid #62464e;border-radius:26px;box-shadow:6px 6px 0 #62464e;padding:22px 26px;max-width:320px;text-align:center;font:600 17px Fredoka,system-ui,sans-serif}
 .fwl-lock big{display:block;font-size:42px}.fwl-lock small{display:block;color:#617399;font-weight:500;margin-top:6px}`;
   document.head.appendChild(st);
