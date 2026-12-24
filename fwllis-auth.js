@@ -18,7 +18,7 @@ window.claude.use=async function(name){
 };
 /* owner gets the full private version of the study hub */
 async function maybeFull(s){
-  if(window.FWLLIS_FULL||!document.documentElement.dataset.fwllisStudy&&!/\/study\/?$/.test(location.pathname))return;
+  if(window.FWLLIS_FULL||!isStudy())return;
   try{const {data,error}=await sb.storage.from('private').download('studyhub-full.html');if(error||!data)return;
     const html=await data.text();window.FWLLIS_FULL=1;document.open();document.write(html);document.close();}catch(e){}
 }
@@ -46,6 +46,19 @@ function ui(s){
     m.textContent='sending…';const {error}=await sb.auth.signInWithOtp({email:e,options:{emailRedirectTo:back}});
     m.textContent=error?'oops: '+error.message:'check your email for the link 💌'};
 }
-ready.then(s=>{const go=()=>{ui(s);if(s)maybeFull(s)};document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go()});
+function isStudy(){return document.documentElement.dataset.fwllisStudy||/\/study\/?$/.test(location.pathname)}
+/* study hub = preview only until you log in */
+function lock(){
+  const st=document.createElement('style');st.textContent=`body>*:not(.fwl-pill):not(.fwl-lock){filter:blur(2.5px);pointer-events:none!important;user-select:none}
+.fwl-lock{position:fixed;inset:0;z-index:99998;display:grid;place-items:center;background:rgba(255,255,255,.35)}
+.fwl-lock>div{background:#fff;color:#2c3a5e;border:3px solid #62464e;border-radius:26px;box-shadow:6px 6px 0 #62464e;padding:22px 26px;max-width:320px;text-align:center;font:600 17px Fredoka,system-ui,sans-serif}
+.fwl-lock big{display:block;font-size:42px}.fwl-lock small{display:block;color:#617399;font-weight:500;margin-top:6px}`;
+  document.head.appendChild(st);
+  const d=document.createElement('div');d.className='fwl-lock';
+  d.innerHTML='<div><big>🔒🐾</big>log in to see fwllis<small>free · tap Google + you’re in ✨<br>tap <b>log in</b> bottom right 👉</small></div>';
+  document.body.appendChild(d);
+  const b=document.querySelector('.fwl-box');if(b)b.hidden=false;
+}
+ready.then(s=>{const go=()=>{ui(s);if(s)maybeFull(s);else lock()};document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go()});
 sb.auth.onAuthStateChange((ev)=>{if(ev==='SIGNED_IN'&&!sessionStorage.fwlIn){sessionStorage.fwlIn=1;location.reload()}if(ev==='SIGNED_OUT')sessionStorage.removeItem('fwlIn')});
 })();

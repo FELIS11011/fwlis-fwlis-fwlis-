@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bella · fwllis</title>
-<meta name="description" content="Bella (fwllis): tiny builds with moving parts, sensors and code.">
-<meta property="og:title" content="Bella · fwllis">
+<title>fwllis builds</title>
+<meta name="description" content="fwllis: tiny builds with moving parts, sensors and code.">
+<meta property="og:title" content="fwllis builds">
 <meta property="og:description" content="my builds: blush carousel, peek barn, phone cases, spirometer, laser cat toy, bike sensor + more">
-<meta property="og:image" content="https://felis11011.github.io/fwlis-fwlis-fwlis-/thumb.png">
+<meta property="og:image" content="https://felis11011.github.io/fwlis-fwlis-fwlis-/thumb.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -189,9 +189,9 @@ footer{text-align:center;color:var(--soft);font-size:15px}
   <header class="band hero"><div class="wrap" style="position:relative"><span class="spark" style="left:44%;top:6%">✦</span><span class="spark" style="left:44%;top:92%;color:#cdbaf0;animation-delay:1s">✦</span><span class="spark" style="right:2%;top:70%;color:#a4e2c8;animation-delay:2s">✦</span>
     <div>
       <div class="emo" aria-hidden="true"><span>🐾</span><span>⚙️</span></div>
-      <p class="hi soft">hi, I'm</p>
-      <h1>Bella</h1>
-      <p class="aka">a.k.a. fwllis</p>
+      <p class="hi soft">builds by</p>
+      <h1>fwllis</h1>
+      
       <div class="stats"><span class="stat"><b><span class="count" data-n="7">7</span></b>builds</span><span class="stat"><b><span class="count" data-n="35">35</span>+</b>printed versions</span><span class="stat"><b><span class="count" data-n="30">30</span>+</b>build videos</span></div>
     </div>
     <div class="side"><a class="bubble" href="https://www.youtube.com/@fwllis" target="_blank" rel="noopener"><b>come watch me build! 🎬</b><span>new videos every day at 5 PM ET 🕔</span><span class="btn sm"><span class="dot"></span>fwllis on YouTube</span></a><svg class="mascot" viewBox="0 0 320 280" role="img" aria-label="A round cute cat with a gear for a tail">
@@ -260,7 +260,7 @@ footer{text-align:center;color:var(--soft);font-size:15px}
         <ellipse cx="112" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
         <ellipse cx="182" cy="246" rx="22" ry="13" fill="#fff3b8" stroke="#62464e" stroke-width="6"/>
       </g>
-    </svg></div><p style="margin:8px 0 0">made by Bella · fwllis 🐾⚙️ · tap anywhere for paws</p></footer>
+    </svg></div><p style="margin:8px 0 0">made by fwllis 🐾⚙️ · tap anywhere for paws</p></footer>
 
 <script>
 {
@@ -336,5 +336,7 @@ const ms=document.querySelector('.mascot');if(ms)ms.addEventListener('click',()=
 if(!rm)document.querySelectorAll('.count').forEach(el=>{const n=+el.dataset.n;let i=0;const st=setInterval(()=>{i++;el.textContent=Math.round(n*i/30);if(i>=30)clearInterval(st)},30)});
 }
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/fwllis-auth.js"></script>
 </body>
 </html>
